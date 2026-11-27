@@ -36,7 +36,7 @@ To setup your local machine for development, please make sure you have the follo
 
 * A modern version of Node.js (version 16.15.0 or later)
   * Installation instructions can be found [here](https://nodejs.org/)
-  * Run in terminal `node -v` to verify your installation, the project was tested on `v17.3.0`
+  * Run `node -v` to check your installed Node.js version.
 * The `func` CLI tool (FunC compiler)
   * Installation instructions can be found [here](https://github.com/ton-defi-org/ton-binaries)
   * Run in terminal `func -V` to verify your installation
